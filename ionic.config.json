@@ -1,0 +1,7 @@
+{
+  "name": "Tugas2Mobile",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
