@@ -38,6 +38,10 @@ const app = createApp(App)
   .use(IonicVue)
   .use(router);
 
+app.config.errorHandler = (err,vm,info) => {
+    alert(err + "\nVM: "+ JSON.stringify(vm) + "\nInfo: "+info);
+}
+
 router.isReady().then(() => {
   app.mount('#app');
 });

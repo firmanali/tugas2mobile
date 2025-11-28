@@ -1,2 +1,18 @@
 /* For information on how to create your own theme, please see:
 http://ionicframework.com/docs/theming/ */
+.loading-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.card-container {
+    margin-top: 20px;
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--ion-color-primary);
+}
